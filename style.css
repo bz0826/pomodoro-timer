@@ -6,7 +6,7 @@
 
 body {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  background: linear-gradient(135deg, #fff5ef 0%, #ffe0d0 50%, #ffd4c4 100%);
   min-height: 100vh;
   display: flex;
   justify-content: center;
@@ -14,10 +14,10 @@ body {
 }
 
 .container {
-  background: white;
+  background: #fef5ec;
   border-radius: 20px;
   padding: 48px;
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 10px 40px rgba(180, 80, 50, 0.12);
   text-align: center;
   max-width: 420px;
   width: 100%;
@@ -26,20 +26,20 @@ body {
 h1 {
   font-size: 28px;
   margin-bottom: 32px;
-  color: #333;
+  color: #4a3228;
 }
 
 .timer {
   font-size: 72px;
   font-weight: 700;
-  color: #e74c3c;
+  color: #d64045;
   margin-bottom: 12px;
   font-variant-numeric: tabular-nums;
 }
 
 .mode-indicator {
   font-size: 18px;
-  color: #666;
+  color: #8c6e5e;
   margin-bottom: 28px;
 }
 
@@ -53,42 +53,42 @@ h1 {
 .buttons button {
   padding: 12px 28px;
   border: none;
-  border-radius: 8px;
+  border-radius: 10px;
   font-size: 16px;
   cursor: pointer;
   transition: all 0.2s;
 }
 
 #startBtn {
-  background: #2ecc71;
+  background: #4caf84;
   color: white;
 }
 
 #startBtn:hover {
-  background: #27ae60;
+  background: #3a8d68;
 }
 
 #pauseBtn {
-  background: #f39c12;
+  background: #e8933e;
   color: white;
 }
 
 #pauseBtn:hover {
-  background: #e67e22;
+  background: #c77a2e;
 }
 
 #pauseBtn:disabled {
-  background: #ccc;
+  background: #d4c5b9;
   cursor: not-allowed;
 }
 
 #resetBtn {
-  background: #95a5a6;
+  background: #bc9b8b;
   color: white;
 }
 
 #resetBtn:hover {
-  background: #7f8c8d;
+  background: #a08070;
 }
 
 .mode-switch {
@@ -101,25 +101,27 @@ h1 {
 
 .mode-btn {
   padding: 8px 16px;
-  border: 2px solid #ddd;
-  border-radius: 8px;
+  border: 2px solid #e6d5ca;
+  border-radius: 10px;
   background: white;
   cursor: pointer;
   font-size: 14px;
   transition: all 0.2s;
+  color: #6b5a50;
 }
 
 .mode-btn:hover {
-  border-color: #e74c3c;
+  border-color: #d64045;
+  color: #d64045;
 }
 
 .mode-btn.active {
-  background: #e74c3c;
+  background: #d64045;
   color: white;
-  border-color: #e74c3c;
+  border-color: #d64045;
 }
 
 .stats {
-  color: #888;
+  color: #ad8e7d;
   font-size: 14px;
 }
