@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>番茄钟</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🍅 番茄钟</h1>
+    <div class="timer" id="timer">25:00</div>
+    <div class="mode-indicator" id="modeText">专注时间</div>
+    <div class="buttons">
+      <button id="startBtn" onclick="start()">开始</button>
+      <button id="pauseBtn" onclick="pause()" disabled>暂停</button>
+      <button id="resetBtn" onclick="reset()">重置</button>
+    </div>
+    <div class="mode-switch">
+      <button class="mode-btn active" onclick="switchMode('focus')" id="focusBtn">25分钟专注</button>
+      <button class="mode-btn" onclick="switchMode('shortBreak')" id="shortBreakBtn">5分钟短休</button>
+      <button class="mode-btn" onclick="switchMode('longBreak')" id="longBreakBtn">15分钟长休</button>
+    </div>
+    <div class="stats">
+      <p>本轮已完成：<span id="sessionCount">0</span> 个番茄</p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
